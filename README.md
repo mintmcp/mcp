@@ -1,6 +1,8 @@
 # MintMCP
 
-MintMCP is a product from the Lutra team; we create tools to help connect AI to data and apps. The MCP servers here from MintMCP make it easy to connect your favorite AI agent (Claude, Cursor, Windsurf, ChatGPT) to email and calendar apps.
+MintMCP is now **Mintive**: agent infrastructure for the enterprise. Putting agents to work takes more than connecting tools. Teams need to control what agents can reach, stop unsafe actions before they run, and keep a record of what each agent did and what it cost. Mintive brings together an MCP gateway, an LLM gateway, real-time guardrails, agent monitoring, and Coworker Agents for Slack.
+
+The MCP servers here make it easy to connect your favorite AI agent (Claude, Cursor, Windsurf, ChatGPT) to email and calendar apps.
 
 When you connect to one of our servers, you will be asked to login using either your Google or Microsoft accounts, and it directly gets you access to all the tools below.
 
